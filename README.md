@@ -19,11 +19,7 @@ qBittorrent 桌面工具，为 qBittorrent 提供 Tracker 批量替换、数据�
 
 ### 备份与恢复
 
-![备份与恢复页](images/backup-v14.png)
-
-### 全局日志
-
-![全局日志页](images/log-v2.png)
+![备份与恢复页](images/backup-v15.png)
 
 ## 运行环境
 
