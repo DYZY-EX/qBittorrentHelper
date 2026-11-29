@@ -4,7 +4,7 @@ qBittorrent 桌面工具，为 qBittorrent 提供 Tracker 批量替换、数据�
 
 ## 下载最新版
 
-打开本仓库的 [Releases 页面](https://github.com/DYZY-EX/qBittorrentHelper/releases)，下载最新版本下的两个文件之一：
+打开本仓库的 [Releases 页面](https://github.com/ROG-EX/qBittorrentHelper/releases)，下载最新版本下的两个文件之一：
 
 | 文件 | 说明 |
 |---|---|
