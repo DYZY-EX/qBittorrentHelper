@@ -24,8 +24,11 @@ qBittorrent 桌面工具，为 qBittorrent 提供 Tracker 批量替换、数据�
 ## 运行环境
 
 - Windows 10 1809（build 17763）及以上 / Windows 11
-- 需要 **Windows App Runtime 1.7**（[微软官方下载](https://aka.ms/windowsappruntimeinstall)）。若运行时提示缺失，先安装它再运行本软件。
+- **.NET 10 Desktop Runtime**（x64，[微软官方下载](https://dotnet.microsoft.com/download/dotnet/10.0)）
+- **Windows App Runtime 2.7**（[微软官方下载](https://aka.ms/windowsappruntimeinstall)）
 - x64 架构
+
+两个运行时缺任何一个都会导致程序无法启动，请先安装再运行。
 
 ## 功能一览
 
