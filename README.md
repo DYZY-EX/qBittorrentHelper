@@ -27,6 +27,7 @@ qBittorrent 桌面工具，为 qBittorrent 提供 Tracker 批量替换、数据�
 - **.NET 10 Desktop Runtime**（x64，[微软官方下载](https://dotnet.microsoft.com/download/dotnet/10.0)）
 - **Windows App Runtime 2.7**（[微软官方下载](https://aka.ms/windowsappruntimeinstall)）
 - x64 架构
+- 技术栈：**.NET 10**（SDK `10.0.404`）+ **Windows App SDK `2.7.0`** + WinUI 3
 
 两个运行时缺任何一个都会导致程序无法启动，请先安装再运行。
 
